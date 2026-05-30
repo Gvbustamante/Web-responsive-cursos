@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis XV Años – Valentina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="valentina.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <ul class="nav__list">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#historia">Mi Historia</a></li>
+      <li><a href="#detalles">Detalles</a></li>
+      <li><a href="#asistencia">Confirmar tu Asistencia</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#regalos">Regalos</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <div class="hero__monogram">V</div>
+      <p class="hero__subtitle">Mis XV Años</p>
+      <h1 class="hero__name">Valentina</h1>
+      <p class="hero__date">24 · 03 · 2025</p>
+      <div class="hero__divider"></div>
+      <div class="countdown" id="countdown">
+        <div class="countdown__item">
+          <span class="countdown__num" id="days">148</span>
+          <span class="countdown__label">Días</span>
+        </div>
+        <div class="countdown__item">
+          <span class="countdown__num" id="hours">10</span>
+          <span class="countdown__label">Horas</span>
+        </div>
+        <div class="countdown__item">
+          <span class="countdown__num" id="minutes">35</span>
+          <span class="countdown__label">Minutos</span>
+        </div>
+        <div class="countdown__item">
+          <span class="countdown__num" id="seconds">42</span>
+          <span class="countdown__label">Segundos</span>
+        </div>
+      </div>
+      <p class="hero__tagline">Cada momento juntos para este gran día.</p>
+    </div>
+    <div class="hero__curtain hero__curtain--left"></div>
+    <div class="hero__curtain hero__curtain--right"></div>
+  </section>
+
+  <!-- ===== ASISTENCIA ===== -->
+  <section class="rsvp" id="asistencia">
+    <div class="section__ornament">✦ ✦ ✦</div>
+    <h2 class="rsvp__title">Confirma tu Asistencia</h2>
+    <p class="rsvp__text">Tu presencia hará que este día sea aún más especial</p>
+    <a href="#asistencia-form" class="btn btn--dark">Confirmar Asistencia</a>
+
+    <form class="rsvp__form" id="asistencia-form">
+      <div class="rsvp__form-row">
+        <input type="text" placeholder="Nombre completo" required />
+        <input type="email" placeholder="Correo electrónico" required />
+      </div>
+      <div class="rsvp__form-row">
+        <input type="tel" placeholder="Teléfono" />
+        <select>
+          <option value="" disabled selected>¿Cuántas personas asistirán?</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4+</option>
+        </select>
+      </div>
+      <textarea placeholder="Mensaje especial (opcional)"></textarea>
+      <button type="submit" class="btn btn--dark">Enviar Confirmación</button>
+    </form>
+  </section>
+
+  <!-- ===== DETALLES ===== -->
+  <section class="details" id="detalles">
+    <div class="section__ornament">✦ ✦ ✦</div>
+    <h2 class="section__title">Detalles del Evento</h2>
+    <div class="details__grid">
+      <div class="details__card">
+        <div class="details__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3>Fecha</h3>
+        <p>24 de Marzo de 2025</p>
+      </div>
+      <div class="details__card">
+        <div class="details__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Hora</h3>
+        <p>10:00 hr</p>
+      </div>
+      <div class="details__card">
+        <div class="details__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Lugar</h3>
+        <p>Macro Salón de la Plaza<br/>Calle del N° 721, La Llana</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DRESS CODE + HISTORIA ===== -->
+  <section class="extras">
+    <div class="dress">
+      <div class="section__ornament">✦ ✦ ✦</div>
+      <h2 class="section__title">Dress Code</h2>
+      <p class="dress__label">Elegante Formal</p>
+      <div class="dress__swatches">
+        <span class="swatch" style="background:#1a0a10;"></span>
+        <span class="swatch" style="background:#3b1f2b;"></span>
+        <span class="swatch" style="background:#5c2d3c;"></span>
+        <span class="swatch" style="background:#8b4a5e;"></span>
+      </div>
+    </div>
+    <div class="historia" id="historia">
+      <div class="section__ornament">✦ ✦ ✦</div>
+      <h2 class="section__title">Mi Historia</h2>
+      <p>Quince años de memorias, sueños y aprendizajes. Acompáñame a celebrar este momento tan especial con las personas que más quiero.</p>
+      <a href="#" class="btn btn--outline">Conoce Más</a>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="gallery" id="galeria">
+    <div class="section__ornament">✦ ✦ ✦</div>
+    <h2 class="section__title">Galería</h2>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall">
+        <div class="gallery__placeholder">
+          <span>V</span>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <span>V</span>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <span>V</span>
+        </div>
+      </div>
+      <div class="gallery__item gallery__item--wide">
+        <div class="gallery__placeholder">
+          <span>V</span>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <span>V</span>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <span>V</span>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="btn btn--dark gallery__btn">Ver Más Fotos</a>
+  </section>
+
+  <!-- ===== REGALOS ===== -->
+  <section class="gifts" id="regalos">
+    <div class="section__ornament">✦ ✦ ✦</div>
+    <h2 class="section__title">Regalos</h2>
+    <p>Tu presencia es el mejor regalo. Si deseas obsequiarme algo, aquí encontrarás algunas ideas.</p>
+    <a href="#" class="btn btn--outline">Ver Mesa de Regalos</a>
+  </section>
+
+  <!-- ===== GRACIAS ===== -->
+  <footer class="thanks">
+    <div class="hero__monogram">V</div>
+    <h2>¡Gracias!</h2>
+    <p>Por ser parte de este día tan importante para mí.</p>
+    <p class="thanks__date">24 · 03 · 2025</p>
+    <div class="thanks__divider"></div>
+    <p class="thanks__copy">© 2025 Valentina · Mis XV Años</p>
+  </footer>
+
+  <script src="valentina.js"></script>
+</body>
+</html>
